@@ -1,0 +1,167 @@
+@font-face {
+    font-family: Stolzl;
+    src: url("fonts/Stolzl-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Stolzl;
+    src: url("fonts/Stolzl-Bold.ttf") format("truetype");
+    font-weight: 700;
+}
+
+body {
+    margin: 0;
+    font-family: Stolzl, sans-serif;
+    background-color: #a8def5;
+    background-image: url("image/background.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #16475e;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+    background: linear-gradient(#ffffffdd, #b8e8f5bb);
+    border-bottom: 1px solid white;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #16475e;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    background-color: #ffffffdf;
+    border: 1px solid white;
+    border-radius: 25px;
+    padding: 35px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px #16719b30;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    color: white;
+}
+
+h1 {
+    font-size: 90px;
+    margin: 0;
+    color: white;
+    text-shadow: 0 3px 10px #16475e;
+}
+
+.hero p {
+    font-size: 22px;
+    text-shadow: 0 2px 5px #16475e;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 30px;
+    background: linear-gradient(#e4ffbf, #83cf43);
+    border: 2px solid white;
+    border-radius: 30px;
+    color: #245912;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 10px #00000020;
+}
+
+.button:hover {
+    background: #d6ffa6;
+}
+
+h2 {
+    font-size: 30px;
+    color: #12698f;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+article {
+    padding: 15px;
+    border-bottom: 1px solid #a7d8eb;
+}
+
+article:last-child {
+    border-bottom: none;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 250px;
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border: 3px solid white;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+footer {
+    background: linear-gradient(#e0faffdd, #94cee8dd);
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: auto;
+    }
+}
